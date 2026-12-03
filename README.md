@@ -3,7 +3,6 @@
 
 SENTINEL is an async, read-only security agent for open-source repositories. It watches pull requests, package changes, workflow files, AI-agent configs, Slack/Jira approval context, and local findings, then turns that evidence into deterministic Discord and Slack alerts.
 
-It is built for the Coral hackathon formula: real problem, multiple data sources, meaningful joins, working demo, and a clear story.
 <img width="1474" height="854" alt="Screen Recording 2026-05-31 234746(1)" src="https://github.com/user-attachments/assets/96d48f96-889c-447b-8735-fcc865dd7bda" />
 
 ## Problem it solves
