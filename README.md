@@ -1,12 +1,12 @@
 # SENTINEL
-**Demmo Video** - https://youtu.be/gIZY1S3MIdg
+**Demo Video** - https://youtu.be/gIZY1S3MIdg
 
 SENTINEL is an async, read-only security agent for open-source repositories. It watches pull requests, package changes, workflow files, AI-agent configs, Slack/Jira approval context, and local findings, then turns that evidence into deterministic Discord and Slack alerts.
 
 It is built for the Coral hackathon formula: real problem, multiple data sources, meaningful joins, working demo, and a clear story.
 <img width="1474" height="854" alt="Screen Recording 2026-05-31 234746(1)" src="https://github.com/user-attachments/assets/96d48f96-889c-447b-8735-fcc865dd7bda" />
 
-## What Problem We Solve
+## Problem it solves
 
 Open-source maintainers now review more than code. A normal pull request can hide a leaked credential, a risky dependency, a workflow permission escalation, a poisoned AI-agent skill, or a GitHub Action typo that changes who gets trusted inside CI.
 <img width="2048" height="1117" alt="13" src="https://github.com/user-attachments/assets/f0c42a16-5dfa-4cf3-a983-015c99d9ba1a" />
@@ -22,7 +22,7 @@ This is already happening:
 
 SENTINEL focuses on the maintainer gap: CI may pass, but the repository attack surface has changed.
 
-## What We Built
+## Build
 <img width="2048" height="1117" alt="16" src="https://github.com/user-attachments/assets/b71b433e-c2e6-45ed-b9dd-3d9b463aad6a" />
 
 
@@ -44,7 +44,7 @@ SENTINEL is a FastAPI service with:
 
 SENTINEL does not block CI. It watches, correlates, scores, and routes evidence fast.
 
-## How We Used Coral
+## Coral Integration
 <img width="2048" height="1117" alt="14" src="https://github.com/user-attachments/assets/fe21f52b-cf50-47a2-bb53-dd02b3a85c5c" />
 
 Coral is the query layer.
